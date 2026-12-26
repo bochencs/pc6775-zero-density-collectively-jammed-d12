@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Vanishing Minimum Density for Collectively Jammed Congruent Sphere Packings in Dimension Twelve (PC-6775)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+date-released: 2026-12-26
+url: "https://github.com/bochencs/pc6775-zero-density-collectively-jammed-d12"
